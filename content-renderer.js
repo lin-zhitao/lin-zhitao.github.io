@@ -70,115 +70,96 @@ function renderAbout(content) {
   img.src = "assets/profile-zhitao-lin.png";
   img.alt = "Zhitao Lin";
   photo.append(img);
-  const caption = el("figcaption");
-  caption.innerHTML = `<span>Zhitao Lin</span><span>林之涛</span><i></i>`;
-  photo.append(caption);
-
-  const copy = el("div", "about-copy");
-  copy.append(el("p", "about-role", content.about.roles));
-  content.about.biography.forEach((text, index) => {
-    copy.append(el("p", index === 0 ? "about-lede" : "", text));
-  });
-
-  const education = el("div", "about-timeline");
-  education.append(el("h2", "", "Education"));
-  content.about.education.forEach((entry) => {
-    const item = el("div", "about-timeline-item");
-    item.append(el("strong", "", entry.title));
-    item.append(el("span", "", entry.meta));
-    education.append(item);
-  });
-  copy.append(education);
-
-  const contact = el("div", "about-contact");
-  contact.append(el("h2", "", "Contact"));
-  const email = el("a", "", content.about.contact.email);
-  email.href = `mailto:${content.about.contact.email}`;
-  contact.append(email);
-  copy.append(contact);
-
+  const { roles, biography, contact, upcoming, name } = content.about;
+  const copy = el("div", "bio");
+  copy.append(el("p", "eyebrow", roles), el("h1", "", name));
+  biography.forEach(text => copy.append(el("p", "bio-text", text)));
+  const socials = el("figcaption", "artist-socials");
+  for (const network of ["Instagram", "Facebook"]) {
+    const url = contact[network.toLowerCase()];
+    if (!url?.startsWith("https://")) continue;
+    const link = el("a", "social-link", network);
+    const arrow = el("span", "", "↗");
+    arrow.setAttribute("aria-hidden", "true");
+    link.append(arrow);
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    socials.append(link);
+  }
+  photo.append(socials);
   root.append(photo, copy);
+  if (upcoming) {
+    const event = el("aside", "commission");
+    event.append(el("span", "eyebrow", upcoming.date),
+      el("h2", "", upcoming.venue), el("p", "", upcoming.credit));
+    copy.append(event);
+  }
+}
+
+function externalLink(label, url) {
+  const link = el("a", "text-link", label + " ↗");
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
 }
 
 function renderWorks(content) {
   const root = document.querySelector("[data-content='projects']");
   if (!root) return;
-  root.innerHTML = "";
-  document.querySelector(".fold-controls")?.remove();
   const works = buildWorks(content);
-  const label = document.querySelector("[data-content='works-label']");
-  const params = new URLSearchParams(window.location.search);
-  const requestedWork = params.get("work") || params.get("id");
-  let current = Math.max(0, works.findIndex((work) => work.id === requestedWork));
+  if (!works.length) return;
+  const params = new URLSearchParams(location.search);
+  const selected = params.get("work") || params.get("id");
+  const list = el("div", "work-index");
+  const stage = el("div", "work-stage");
+  const preview = el("a", "work-preview");
+  const caption = el("div", "work-caption");
+  const description = el("div", "preview-description");
+  const controls = el("div", "work-arrows");
+  let current = -1;
 
-  function paint() {
-    root.innerHTML = "";
-    if (label) label.textContent = `WORKS ${current + 1}/${works.length}`;
-    works.forEach((work, index) => {
-      const offset = index - current;
-      const page = el("article", "fold-page");
-      page.tabIndex = 0;
-      page.dataset.index = String(index);
-      page.style.setProperty("--offset", offset);
-      page.classList.toggle("is-current", index === current);
-      page.classList.toggle("is-before", index < current);
-      page.classList.toggle("is-after", index > current);
-
-      const link = el("a", "fold-link");
-      link.href = `work-detail.html?id=${encodeURIComponent(work.id)}`;
-      link.setAttribute("aria-label", `Open ${work.title}`);
-      link.addEventListener("click", (event) => {
-        if (index !== current) {
-          event.preventDefault();
-          current = index;
-          paint();
-        }
-      });
-
-      const visual = el("figure", "fold-visual");
-      const img = el("img");
-      img.src = work.image;
-      img.alt = work.title;
-      visual.append(img);
-      const info = el("div", "fold-info");
-      info.append(el("strong", "", work.title));
-      info.append(el("span", "", work.form || work.medium));
-      link.append(visual, info);
-      page.append(link);
-
-      page.addEventListener("click", () => {
-        if (index !== current) {
-          current = index;
-          paint();
-        }
-      });
-      page.addEventListener("keydown", (event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          current = index;
-          paint();
-        }
-      });
-      root.append(page);
+  function select(index) {
+    if (current === index) return;
+    current = index;
+    const work = works[index];
+    Array.from(list.children).forEach((link, i) => {
+      link.classList.toggle("active", i === index);
+      preview.children[i].classList.toggle("active", i === index);
     });
+    preview.href = list.children[index].href;
+    preview.setAttribute("aria-label", "Open " + work.title);
+    description.textContent = work.form || work.medium;
+    if (work.watch) description.append(externalLink(work.watchLabel, work.watch));
   }
 
-  const controls = el("div", "fold-controls");
-  controls.innerHTML = `<button data-fold-prev type="button">Prev</button><button data-fold-next type="button">Next</button>`;
-  root.after(controls);
-  controls.querySelector("[data-fold-prev]").addEventListener("click", (event) => {
-    event.preventDefault();
-    event.stopPropagation();
-    current = Math.max(0, current - 1);
-    paint();
+  works.forEach((work, i) => {
+    const link = el("a", "work-item");
+    link.href = `work-detail.html?v=20261213-15&id=${encodeURIComponent(work.id)}`;
+    link.append(el("span", "", work.title), el("small", "", work.year));
+    link.addEventListener("pointerenter", e => {
+      if (e.pointerType === "mouse") select(i);
+    });
+    link.addEventListener("focus", () => select(i));
+    list.append(link);
+    const image = el("img");
+    image.src = work.image;
+    image.alt = "";
+    preview.append(image);
   });
-  controls.querySelector("[data-fold-next]").addEventListener("click", (event) => {
-    event.preventDefault();
-    event.stopPropagation();
-    current = Math.min(works.length - 1, current + 1);
-    paint();
-  });
-  paint();
+
+  for (const direction of [-1, 1]) {
+    const button = el("button", "", direction < 0 ? "←" : "→");
+    button.type = "button";
+    button.setAttribute("aria-label", direction < 0 ? "Previous work" : "Next work");
+    button.onclick = () => select((current + direction + works.length) % works.length);
+    controls.append(button);
+  }
+  caption.append(description, controls);
+  stage.append(preview, caption);
+  root.replaceChildren(list, stage);
+  select(Math.max(0, works.findIndex(work => work.id === selected)));
 }
 
 function renderWorkDetail(content) {
@@ -187,14 +168,17 @@ function renderWorkDetail(content) {
   const works = buildWorks(content);
   const params = new URLSearchParams(window.location.search);
   const id = params.get("id") || works[0]?.id;
-  const work = works.find((entry) => entry.id === id) || works[0];
-  if (!work) return;
+  const work = works.find((entry) => entry.id === id);
+  if (!work) {
+    location.replace("works.html?v=20261213-15");
+    return;
+  }
 
   document.title = `${work.title} | Zhitao Lin`;
   root.innerHTML = "";
 
   const back = el("a", "detail-back", "← Back");
-  back.href = `works.html?work=${encodeURIComponent(work.id)}`;
+  back.href = `works.html?v=20261213-15&work=${encodeURIComponent(work.id)}`;
   root.append(back);
 
   const hero = el("figure", "detail-hero");
@@ -210,10 +194,10 @@ function renderWorkDetail(content) {
     <i></i>
     <dl>
       <div><dt>Year</dt><dd>${work.year || ""}</dd></div>
-      <div><dt>Form</dt><dd>${work.form || ""}</dd></div>
       <div><dt>Medium</dt><dd>${work.medium || ""}</dd></div>
     </dl>
   `;
+  if (work.watch) header.append(externalLink(work.watchLabel, work.watch));
   root.append(header);
 
   const body = el("section", "detail-body");
@@ -228,8 +212,13 @@ function renderWorkDetail(content) {
   }
   if (work.presentations?.length) {
     const list = el("div", "detail-presentations");
-    list.append(el("h2", "", "Presentations"));
+    list.append(el("h2", "", "Selected Presentations"));
     work.presentations.forEach((line) => list.append(el("p", "", line)));
+    if (work.sources?.length) {
+      const links = el("div", "presentation-links");
+      work.sources.forEach(source => links.append(externalLink(source.label, source.url)));
+      list.append(links);
+    }
     text.append(list);
   }
   if (work.photoCredit?.length) {
@@ -242,11 +231,6 @@ function renderWorkDetail(content) {
   if (work.credits?.length) {
     technical.append(el("h2", "", "Credits"));
     work.credits.forEach((line) => technical.append(el("p", "", line)));
-  }
-  const system = work.system || work.technical || [];
-  if (system.length) {
-    technical.append(el("h2", "", "System"));
-    system.forEach((line) => technical.append(el("p", "", line)));
   }
   body.append(text, technical);
   root.append(body);
@@ -271,15 +255,22 @@ function renderCompositions(content) {
 
       const facts = el("div", "composition-facts");
       if (item.facts?.length) {
-        item.facts.forEach((fact) => {
-          const factNode = el("p");
-          factNode.innerHTML = `<span>${fact.label}</span>${fact.value}`;
-          facts.append(factNode);
-        });
+        for (const { label, value } of item.facts) {
+          if (label === "Location") continue;
+          if (label === "Conductor / Performer" && value.includes(" · ")) {
+            const [conductor, ensemble] = value.split(" · ");
+            facts.append(el("p", "", ensemble), el("p", "", conductor + ", conductor"));
+          } else if (label === "Award") {
+            facts.append(el("p", "distinction", value));
+          } else {
+            facts.append(el("p", "", label === "Libretto" ? "Text by " + value : value));
+          }
+        }
       } else {
         facts.append(el("p", "", item.description || ""));
       }
 
+      if (item.watch) facts.append(externalLink("Watch performance", item.watch));
       row.append(el("span", "composition-year", item.year || ""), title, facts);
       article.append(row);
     });
@@ -293,26 +284,9 @@ function renderCompositions(content) {
 function renderResearch(content) {
   const headline = document.querySelector("[data-content='research-headline']");
   const paragraphs = document.querySelector("[data-content='research-paragraphs']");
-  const tags = document.querySelector("[data-content='research-tags']");
-  const notes = document.querySelector("[data-content='research-notes']");
-  if (headline) headline.textContent = content.research.headline;
-  if (paragraphs) {
-    paragraphs.innerHTML = "";
-    content.research.paragraphs.forEach((text) => paragraphs.append(el("p", "", text)));
-  }
-  if (tags) {
-    tags.innerHTML = "";
-    content.research.tags.forEach((tag) => tags.append(el("span", "", tag)));
-  }
-  if (notes) {
-    notes.innerHTML = "";
-    content.research.notes.forEach((note) => {
-      const article = el("article");
-      article.append(el("h2", "", note.title));
-      article.append(el("p", "", note.body));
-      notes.append(article);
-    });
-  }
+  if (!headline || !paragraphs) return;
+  headline.textContent = content.research.headline;
+  content.research.paragraphs.forEach(text => paragraphs.append(el("p", "", text)));
 }
 
 loadContent()

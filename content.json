@@ -1,16 +1,16 @@
 {
   "about": {
     "name": "Zhitao Lin 林之涛",
-    "roles": "Composer • New Media Artist • Sound Engineer",
+    "roles": "Composer & New Media Artist",
     "biography": [
-      "Zhitao Lin is a composer and new media artist working at the intersection of sound, computation, and cultural memory. His practice combines algorithmic composition, embodied interaction, and audiovisual system design to explore how emerging technologies may open new forms of artistic creation and live performance.",
-      "Rather than approaching art as direct expression, he investigates how body, sound, and image are translated and reorganized through technological systems, and how these processes reshape perception, authorship, and aesthetic form.",
-      "Drawing on Chinese aesthetic thought, spectral thinking, and experimental performance, his work has been presented internationally, including at the International Computer Music Conference, SIGGRAPH Asia Real-Time Live, and the IRCAM Forum Workshop.",
-      "Lin is a Doctor of Musical Arts candidate in composition at the Peabody Institute of the Johns Hopkins University."
+      "Zhitao Lin composes for orchestras, chamber ensembles and the people who move through his installations.",
+      "Based in Baltimore, Lin draws on Buddhist ideas of impermanence. His music often begins with a sound on the verge of disappearing, a moment when the ear is free to imagine what comes next.",
+      "His scores have been interpreted by violinist Peter Sheppard Skærved, trumpeter Marco Blaauw and the Parker and Mivos quartets.",
+      "In 2025, Lin’s work was presented at the Shanghai Concert Hall and the Emerson College Media Art Gallery in Boston, and featured in Real-Time Live! at SIGGRAPH Asia in Hong Kong. In 2026, he presented his work at IRCAM Forum Workshops in Paris and Tokyo."
     ],
     "education": [
       {
-        "title": "Doctor of Musical Arts Degree",
+        "title": "Doctor of Musical Arts in Composition (in progress)",
         "meta": "Peabody Institute, Johns Hopkins University · Baltimore, MD"
       },
       {
@@ -23,46 +23,60 @@
       }
     ],
     "contact": {
-      "email": "lin_zhitao@berkeley.edu",
+      "email": "zlin38@jhu.edu",
       "youtube": "YouTube",
-      "facebook": "Facebook",
-      "instagram": "Instagram"
+      "facebook": "https://www.facebook.com/Max.linzt",
+      "instagram": "https://www.instagram.com/zhitaolin.lzt/"
+    },
+    "upcoming": {
+      "date": "Summer 2027",
+      "venue": "Lincoln Center, New York",
+      "credit": "Commissioned by the John F. Kennedy Center for the Performing Arts."
     }
   },
   "research": {
-    "headline": "Art is not expression, but convergence.",
+    "headline": "I compose in the space where one thing becomes another.",
     "paragraphs": [
-      "My research examines how body, sound, and image are captured, compressed, and reorganized within technological systems.",
-      "I understand art not as direct expression, but as a process of convergence: unstable gestures, desires, and sensory traces enter a system, where they are translated into sound, image, and form.",
-      "In my work, sound often appears as the result of convergence, while image remains closer to an unfinished state—revealing the noise, error, and instability that optimization usually hides."
-    ],
-    "tags": [
-      "Convergence",
-      "Embodied Input",
-      "Algorithmic Aesthetics"
-    ],
-    "notes": [
-      {
-        "title": "Body As Input",
-        "body": "Gesture is treated not as direct expression, but as unstable data entering a technological system."
-      },
-      {
-        "title": "System As Convergence",
-        "body": "The system processes difference, error, and desire, compressing them into relations that can be sensed as form."
-      },
-      {
-        "title": "Form As Emergence",
-        "body": "What appears as form is not a final beauty, but a temporary convergence where instability briefly becomes legible."
-      }
+      "I call this uncertainty jian (間). I can still recognize what I hear, even as it begins to sound like something else.",
+      "I draw a tone towards white noise. At some point I have to lean in to hear its pitch. I often begin composing there, listening for what an orchestra might make of that fragile sound.",
+      "I find the same uncertainty in the way I see. A figure scatters into grains of light, and my eye keeps drawing its outline. When the next figure appears, I see it through the one that has just disappeared.",
+      "When I bring a body, a sound and an image together, each changes how I perceive the others. A phrase can make a still hand seem to rise. A wash of ink can make a silence feel longer.",
+      "I create experiences that open up new ways of perceiving the world."
     ]
   },
   "projects": [
     {
+      "id": "from-gesture-to-phrase",
+      "title": "Phrase",
+      "year": "2026",
+      "form": "Interactive performance",
+      "medium": "Dance, machine learning and recorded guqin",
+      "image": "assets/phrase-live.png",
+      "description": [
+        "Phrase is an interactive performance work that explores the relationship between choreographic movement and musical phrasing through dance, machine learning, and recordings of the guqin, a Chinese zither.",
+        "Developed from the interactive framework of Liminal, the work focuses on how a dancer shapes movement over time. Camera-based motion tracking follows changes in energy and articulation across an entire gesture, from the initial impulse through sustained motion, release, and stillness.",
+        "These changes shape the density, register, and ornamentation of the guqin phrases in real time. A moment of hesitation can prolong a musical gesture or open a silence between two recorded sounds.",
+        "As the dancer responds to the emerging music, movement and sound continually reshape one another."
+      ],
+      "credits": [
+        "Music and interaction: Zhitao Lin"
+      ],
+      "presentations": [
+        "November 2026 — IRCAM Forum Workshops, Tokyo · Presented as “From Gesture to Phrase”"
+      ],
+      "sources": [
+        {
+          "label": "IRCAM Forum",
+          "url": "https://forum.ircam.fr/article/from-gesture-to-phrase-real-time-dance-to-music-recomposition-by-zhitao-lin/"
+        }
+      ]
+    },
+    {
       "id": "liminal",
       "title": "Liminal",
       "year": "2025",
-      "form": "AI-driven interactive audiovisual installation",
-      "medium": "Computer vision, generative visuals, real-time sound, projection",
+      "form": "Interactive audiovisual installation",
+      "medium": "Gesture tracking, generative sound and projected imagery",
       "image": "assets/work-liminal-film.jpg",
       "description": [
         "Liminal is an AI-driven interactive audiovisual installation that transforms audience movement into real-time sound and image.",
@@ -70,10 +84,10 @@
         "Drawing from Raden（螺钿） craftsmanship, Chinese ink-wash painting, and Tao Yuanming's Peach Blossom Spring, Liminal explores a space between tradition and computation, spectator and co-creator, human intention and machine process."
       ],
       "presentations": [
-        "March 2026 — IRCAM Forum Workshops, IRCAM & Centre des Arts (CDA), Paris / Enghien-les-Bains",
-        "December 2025 — SIGGRAPH Asia Real-Time Live, Hong Kong Convention and Exhibition Centre (HKCEC), Hong Kong",
-        "June 2025 — International Computer Music Conference (ICMC), Emerson College Media Art Gallery, Boston",
-        "April 2025 — Digi Muse Music and Technology Festival, Shanghai Concert Hall, Shanghai"
+        "March 2026 — IRCAM Forum Workshops, Paris and Enghien-les-Bains",
+        "December 2025 — SIGGRAPH Asia Real-Time Live!, Hong Kong",
+        "June 2025 — International Computer Music Conference, Emerson College Media Art Gallery, Boston",
+        "April 2025 — Digi Muse, Shanghai Concert Hall, Shanghai"
       ],
       "credits": [
         "Concept, sound, and interaction: Zhitao Lin",
@@ -90,46 +104,61 @@
       ],
       "photoCredit": [
         "Images courtesy of SIGGRAPH Asia 2025."
+      ],
+      "sources": [
+        {
+          "label": "IRCAM Forum",
+          "url": "https://forum.ircam.fr/article/detail/liminal-a-humanai-interaction-space-between-control-and-autonomy/"
+        },
+        {
+          "label": "SIGGRAPH Asia · Real-Time Live!",
+          "url": "https://sa2025.conference-schedule.org/presentation/?id=real_103&sess=sess311"
+        },
+        {
+          "label": "ICMC Boston",
+          "url": "https://icmc2025.sites.northeastern.edu/installations/"
+        },
+        {
+          "label": "Emerson Contemporary",
+          "url": "https://emersoncontemporary.org/event/liminal-by-zhitao-lin/"
+        }
       ]
     },
     {
-      "id": "ear-on-the-edge-of-the-eye",
-      "title": "Ear on the Edge of the Eye",
-      "year": "2025",
-      "form": "Interactive sound installation",
-      "medium": "Spatial movement tracking, AI-generated music, sculptural installation",
-      "image": "assets/work-ear-on-the-edge-of-the-eye-film.jpg",
+      "title": "Karma 業",
+      "year": "2024",
+      "id": "karma",
+      "form": "Audiovisual performance",
+      "medium": "Solo violin and moving image",
+      "image": "assets/karma-visual.png",
       "description": [
-        "Ear on the Edge of the Eye extends the real-time AI generative system first introduced in Liminal, transforming spatial movement into a musical act.",
-        "Centered around Winter Hart's tornado-inspired sculpture, the installation invites audiences to step inside an evolving sonic field where music is continuously born from presence and motion.",
-        "As the audience moves through space, the AI system interprets position and movement to generate two distinct musical environments: the outer region evokes the spectral turbulence of a storm, while the central area unfolds into a state of calm and balance — the stillness within motion.",
-        "Through this immersive interaction, the work allows non-specialist listeners to experience the creative emergence of sound itself, turning listening into a tangible act of co-creation between human, space, and machine."
-      ],
-      "presentations": [
-        "Synesthesia 2025"
+        "Karma is an audiovisual work for solo violin and moving image. Drawing on the Buddhist concept of karmic obstruction (業障), the piece explores desire, rebirth, and the dissolution of the body.",
+        "Spectral approaches to composition inform the violin writing. The interplay between a tone and its constituent frequencies finds a visual counterpart in the shifting contours of the human figure.",
+        "The fixed visual sequence draws on images generated with Stable Diffusion at intermediate stages between figuration and noise. As one image dissolves into the next, the outline of a shoulder briefly belongs to two bodies.",
+        "In Karma, the persistence of one form within another gives visual expression to the lasting effects of desire. The gradual dissolution of the figure invites a corresponding shift in listening, from the sound of the violin as a whole to the individual frequencies within it."
       ],
       "credits": [
-        "Music and AI music system: Zhitao Lin",
-        "Art installation: Winter Hart",
-        "Presented by: Synesthesia 2025",
-        "In collaboration with: Maryland Institute College of Art (MICA) and the Peabody Institute of Johns Hopkins University"
+        "Composition and visuals: Zhitao Lin",
+        "Violin: Peter Sheppard Skærved"
       ],
+      "watch": "https://www.youtube.com/watch?v=7ST6eFxMuVg",
+      "watchLabel": "Watch performance",
       "system": [
-        "Real-time AI generative music system",
-        "Spatial movement tracking",
-        "Interactive sonic field design",
-        "Two-zone musical environment"
+        "Solo violin",
+        "Non-interactive moving image",
+        "Image generation with Stable Diffusion",
+        "Cross-dissolves between selected image states"
       ],
-      "photoCredit": [
-        "Images courtesy of Synesthesia 2025."
+      "archivedPresentations": [
+        "October 24, 2024 — Cohen-Davison Theatre, Baltimore"
       ]
     },
     {
       "id": "bodhi",
       "title": "Bodhi 菩提",
       "year": "2024",
-      "form": "Orchestral work with AR visuals",
-      "medium": "Symphony orchestra, spectral orchestration, AR visual system",
+      "form": "Orchestral work with augmented reality",
+      "medium": "Symphony orchestra, field recordings and augmented reality (AR)",
       "image": "assets/work-bodhi-film.jpg",
       "description": [
         "Bodhi is an orchestral work that explores spectral music inspired by Tibetan Buddhist chanting and ceremonial horns.",
@@ -140,21 +169,23 @@
       "recognition": [
         "Honorable Mention — 2024 DeLillo Composition Competition"
       ],
-      "presentations": [
-        "Performed by the Peabody Symphony Orchestra",
-        "Conducted by Ryo Hasegawa"
-      ],
       "credits": [
-        "Composed and AR-designed by: Zhitao Lin",
-        "Conductor: Ryo Hasegawa",
-        "Performed by: Peabody Symphony Orchestra"
+        "Composition and artistic direction: Zhitao Lin",
+        "AR design and development: Zhitao Lin",
+        "Peabody Symphony Orchestra",
+        "Conductor: Ryo Hasegawa"
       ],
       "system": [
         "Spectral orchestration",
         "Tibetan Buddhist chanting and ceremonial horn references",
         "AR immersive visual system",
-        "Real-time conductor-mapped visuals",
         "Dunhuang Thousand Buddha Caves visual materials"
+      ],
+      "watch": "https://www.youtube.com/watch?v=lEPDmozrgAU",
+      "watchLabel": "Watch performance",
+      "archivedPresentations": [
+        "Performed by the Peabody Symphony Orchestra",
+        "Conducted by Ryo Hasegawa"
       ]
     },
     {
@@ -162,7 +193,7 @@
       "title": "Dvesha",
       "year": "2023",
       "form": "Live audiovisual performance",
-      "medium": "Solo violin, AI sound system, projection mapping",
+      "medium": "Violin, wood, metal, live electronics and projection",
       "image": "assets/work-dvesha-film.jpg",
       "description": [
         "Dvesha is a hybrid performance piece for solo violin and AI-generated audiovisual improvisation.",
@@ -170,20 +201,20 @@
         "The system listens and responds in real time, using AI to generate complementary electronic textures, while projection mapping creates a reactive, dreamlike visual field.",
         "The performance space becomes a surreal audiovisual landscape where digital and acoustic gestures mirror and transform one another, revealing the tension between human agency and machine spontaneity."
       ],
-      "presentations": [
-        "Violin performance by Qiao Dan",
-        "Live electronics and improvisation by Zhitao Lin"
-      ],
       "credits": [
-        "Composed and AI sound-visual interaction designed by: Zhitao Lin",
-        "Live electronics and improvisation: Zhitao Lin",
-        "Violin performance: Qiao Dan"
+        "Composition, live electronics and audiovisual interaction: Zhitao Lin",
+        "Violin: Qiao Dan"
       ],
       "system": [
         "Real-time audio analysis",
         "AI-driven sonic response system",
         "Architectural projection mapping",
         "Custom gesture-reactive patches for sound and light"
+      ],
+      "watch": "https://www.youtube.com/watch?v=KsBmFR3GcXY",
+      "watchLabel": "Watch performance",
+      "archivedPresentations": [
+        "October 29, 2023 — Leith Symington Griswold Hall, Baltimore"
       ]
     }
   ],
@@ -194,7 +225,7 @@
         {
           "title": "Bodhi 菩提",
           "year": "2024",
-          "format": "For orchestra + VR integration",
+          "format": "For orchestra, field recordings and augmented reality",
           "facts": [
             {
               "label": "Award",
@@ -209,7 +240,8 @@
               "value": "Baltimore, USA"
             }
           ],
-          "description": "Orchestral composition with VR integration. Honorable Mention, 2024 DeLillo Composition Competition. Conducted by Ryo Hasegawa and performed by the Peabody Symphony Orchestra at Miriam A. Friedberg Concert Hall, Baltimore, April 23, 2024."
+          "description": "Orchestral composition with augmented reality designed and developed by Zhitao Lin. Honorable Mention, 2024 DeLillo Composition Competition. Conducted by Ryo Hasegawa and performed by the Peabody Symphony Orchestra at Miriam A. Friedberg Concert Hall, Baltimore, April 23, 2024.",
+          "watch": "https://www.youtube.com/watch?v=lEPDmozrgAU"
         },
         {
           "title": "Ocean Mist at Twilight 青海波",
@@ -229,7 +261,8 @@
               "value": "Baltimore, USA"
             }
           ],
-          "description": "Winner, 2022 Macht Orchestral Composition Prize. Conducted by Hae Lee and performed by the Peabody Symphony Orchestra at Miriam A. Friedberg Concert Hall, Baltimore, October 20, 2021."
+          "description": "Winner, 2022 Macht Orchestral Composition Prize. Conducted by Hae Lee and performed by the Peabody Symphony Orchestra at Miriam A. Friedberg Concert Hall, Baltimore, October 20, 2021.",
+          "watch": "https://www.youtube.com/watch?v=0Iy_xZcXGfM"
         },
         {
           "title": "Whisper of Buddha",
@@ -245,7 +278,8 @@
               "value": "Berkeley, USA"
             }
           ],
-          "description": "Conducted by David Milnes and performed by the UC Berkeley Symphony Orchestra at Hertz Hall, Berkeley, April 11, 2019."
+          "description": "Conducted by David Milnes and performed by the UC Berkeley Symphony Orchestra at Hertz Hall, Berkeley, April 11, 2019.",
+          "watch": "https://www.youtube.com/watch?v=Ad0q3cxxDJY"
         }
       ]
     },
@@ -266,7 +300,8 @@
               "value": "Baltimore, USA"
             }
           ],
-          "description": "Conducted by Juliano Aniceto and performed by the Old Bay New Music Ensemble at Joe Byrd Hall, Baltimore, April 23, 2023."
+          "description": "Conducted by Juliano Aniceto and performed by the Old Bay New Music Ensemble at Joe Byrd Hall, Baltimore, April 23, 2023.",
+          "watch": "https://www.youtube.com/watch?v=Gpcdh_llI34"
         },
         {
           "title": "The Entropy of Dreams 梦的熵界",
@@ -286,7 +321,8 @@
               "value": "Tashkent, Uzbekistan"
             }
           ],
-          "description": "Performed by the Omnibus Ensemble. Recorded in Tashkent, December 12, 2020."
+          "description": "Performed by the Omnibus Ensemble. Recorded in Tashkent, December 12, 2020.",
+          "watch": "https://www.youtube.com/watch?v=Bx0BQA65c-Y"
         }
       ]
     },
@@ -307,7 +343,8 @@
               "value": "Baltimore, USA"
             }
           ],
-          "description": "Performed by the Parker Quartet at Leith Symington Griswold Hall, Baltimore, September 14, 2022."
+          "description": "Performed by the Parker Quartet at Leith Symington Griswold Hall, Baltimore, September 14, 2022.",
+          "watch": "https://www.youtube.com/watch?v=UuXjnK9PsTk"
         },
         {
           "title": "Amorphous",
@@ -323,7 +360,49 @@
               "value": "New York, USA"
             }
           ],
-          "description": "Performed by the Mivos Quartet in New York, March 12, 2021."
+          "description": "Performed by the Mivos Quartet in New York, March 12, 2021.",
+          "watch": "https://www.youtube.com/watch?v=4lUmNLoxxOo"
+        }
+      ]
+    },
+    {
+      "category": "Audiovisual",
+      "items": [
+        {
+          "title": "Karma 業",
+          "year": "2024",
+          "format": "For violin and moving image",
+          "facts": [
+            {
+              "label": "Performer",
+              "value": "Peter Sheppard Skærved, violin"
+            }
+          ],
+          "watch": "https://www.youtube.com/watch?v=7ST6eFxMuVg"
+        }
+      ]
+    },
+    {
+      "category": "Sound Installation",
+      "items": [
+        {
+          "title": "Ear on the Edge of the Eye",
+          "year": "2025",
+          "format": "Interactive sound installation",
+          "facts": [
+            {
+              "label": "Music",
+              "value": "Zhitao Lin, music and AI music system"
+            },
+            {
+              "label": "Installation",
+              "value": "Winter Hart, installation"
+            },
+            {
+              "label": "Presentation",
+              "value": "Synesthesia 2025"
+            }
+          ]
         }
       ]
     },
@@ -349,18 +428,19 @@
         {
           "title": "Dvesha",
           "year": "2023",
-          "format": "For violin + AI-responsive electronics",
+          "format": "For violin and live electronics",
           "facts": [
             {
               "label": "Performer",
-              "value": "Qiao Dan · Zhitao Lin"
+              "value": "Qiao Dan, violin · Zhitao Lin, live electronics"
             },
             {
               "label": "Location",
               "value": "Baltimore, USA"
             }
           ],
-          "description": "Violin and AI-responsive electronics. Performed by Qiao Dan and Zhitao Lin at Leith Symington Griswold Hall, Baltimore, October 29, 2023."
+          "description": "Violin and AI-responsive electronics. Performed by Qiao Dan and Zhitao Lin at Leith Symington Griswold Hall, Baltimore, October 29, 2023.",
+          "watch": "https://www.youtube.com/watch?v=KsBmFR3GcXY"
         }
       ]
     },
@@ -370,7 +450,7 @@
         {
           "title": "Metallic Birds",
           "year": "2023",
-          "format": "For solo trumpet",
+          "format": "For solo double-bell trumpet",
           "facts": [
             {
               "label": "Performer",
@@ -381,7 +461,8 @@
               "value": "Baltimore, USA"
             }
           ],
-          "description": "Performed by Marco Blaauw at Cohen-Davison Theatre, Baltimore, April 11, 2023."
+          "description": "Performed by Marco Blaauw at Cohen-Davison Theatre, Baltimore, April 11, 2023.",
+          "watch": "https://www.youtube.com/watch?v=DBAGE8uloJ0"
         },
         {
           "title": "Banshee",
@@ -438,14 +519,15 @@
           "facts": [
             {
               "label": "Performer",
-              "value": "Jessie Nucho · Joanne de Mars"
+              "value": "Jessie Nucho, flute · Joanne de Mars, cello"
             },
             {
               "label": "Location",
               "value": "Berkeley, USA"
             }
           ],
-          "description": "Performed by Jessie Nucho and Joanne de Mars in Berkeley, November 2018."
+          "description": "Performed by Jessie Nucho and Joanne de Mars in Berkeley, November 2018.",
+          "watch": "https://www.youtube.com/watch?v=zjCAUTPLL9c"
         }
       ]
     },
@@ -463,14 +545,15 @@
             },
             {
               "label": "Performer",
-              "value": "Caroline Lacy · Hsiao-Ying Lin"
+              "value": "Caroline Lacy, mezzo-soprano · Hsiao-Ying Lin, piano"
             },
             {
               "label": "Location",
               "value": "Baltimore, USA"
             }
           ],
-          "description": "Libretto by Cao Xueqin. Performed by Caroline Lacy and Hsiao-Ying Lin at Hilda and Douglass Goodwin Hall, Baltimore, April 29, 2022."
+          "description": "Libretto by Cao Xueqin. Performed by Caroline Lacy and Hsiao-Ying Lin at Hilda and Douglass Goodwin Hall, Baltimore, April 29, 2022.",
+          "watch": "https://www.youtube.com/watch?v=iVCpse0u_8M"
         }
       ]
     }
@@ -491,6 +574,40 @@
     {
       "name": "Oscar Bettison",
       "date": "February 25, 2021"
+    }
+  ],
+  "archivedProjects": [
+    {
+      "id": "ear-on-the-edge-of-the-eye",
+      "title": "Ear on the Edge of the Eye",
+      "year": "2025",
+      "form": "Interactive sound installation",
+      "medium": "Spatial movement tracking, AI-generated music, sculptural installation",
+      "image": "assets/work-ear-on-the-edge-of-the-eye-film.jpg",
+      "description": [
+        "Ear on the Edge of the Eye extends the real-time AI generative system first introduced in Liminal, transforming spatial movement into a musical act.",
+        "Centered around Winter Hart's tornado-inspired sculpture, the installation invites audiences to step inside an evolving sonic field where music is continuously born from presence and motion.",
+        "As the audience moves through space, the AI system interprets position and movement to generate two distinct musical environments: the outer region evokes the spectral turbulence of a storm, while the central area unfolds into a state of calm and balance — the stillness within motion.",
+        "Through this immersive interaction, the work allows non-specialist listeners to experience the creative emergence of sound itself, turning listening into a tangible act of co-creation between human, space, and machine."
+      ],
+      "presentations": [
+        "Synesthesia 2025"
+      ],
+      "credits": [
+        "Music and AI music system: Zhitao Lin",
+        "Art installation: Winter Hart",
+        "Presented by: Synesthesia 2025",
+        "In collaboration with: Maryland Institute College of Art (MICA) and the Peabody Institute of Johns Hopkins University"
+      ],
+      "system": [
+        "Real-time AI generative music system",
+        "Spatial movement tracking",
+        "Interactive sonic field design",
+        "Two-zone musical environment"
+      ],
+      "photoCredit": [
+        "Images courtesy of Synesthesia 2025."
+      ]
     }
   ]
 }

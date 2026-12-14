@@ -1,76 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Research | Zhitao Lin</title>
-  <meta name="description" content="Research by Zhitao Lin on algorithmic composition, embodied interaction, audiovisual systems, and cultural memory.">
-  <link rel="stylesheet" href="styles.css">
+  <title>Concept | Zhitao Lin</title>
+  <meta name="description" content="Jian (間) — Zhitao Lin on composing between tone and noise, motion and stillness, sound and image.">
+  <link rel="stylesheet" href="jian.css?v=20261213-15">
+  <link rel="stylesheet" href="styles.css?v=20261213-15">
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav" aria-label="Primary navigation">
-      <a href="about.html">About</a>
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="works.html">Works</a>
-      <a href="compositions.html">Compositions</a>
+    <a href="index.html?v=20261213-15" class="signature">Zhitao Lin <span>林之涛</span></a>
+    <nav aria-label="Primary navigation">
+      <a href="works.html?v=20261213-15">Works</a>
+      <a href="compositions.html?v=20261213-15">Compositions</a>
+      <a href="research.html?v=20261213-15" aria-current="page">Concept</a>
+      <a href="about.html?v=20261213-15">About</a>
     </nav>
   </header>
 
-  <main class="research-page">
-    <div class="vertical-page-label">RESEARCH</div>
-    <section class="research-hero" aria-label="Current research">
-      <div class="research-copy">
-        <div class="research-mark" aria-hidden="true"></div>
-        <h1 data-content="research-headline">Art is not expression, but convergence.</h1>
-        <div data-content="research-paragraphs">
-          <p>My research examines how body, sound, and image are captured, compressed, and reorganized within technological systems.</p>
-          <p>I understand art not as direct expression, but as a process of convergence: unstable gestures, desires, and sensory traces enter a system, where they are translated into sound, image, and form.</p>
-          <p>In my work, sound often appears as the result of convergence, while image remains closer to an unfinished state—revealing the noise, error, and instability that optimization usually hides.</p>
-        </div>
-        <div class="research-actions">
-          <a href="works.html">Enter Works →</a>
-          <a href="about.html">Read Statement →</a>
-        </div>
-        <div class="research-tags" aria-label="Research areas" data-content="research-tags">
-          <span>Algorithmic Composition</span>
-          <span>Embodied Interaction</span>
-          <span>Audiovisual Systems</span>
-        </div>
+  <main class="statement">
+    <section class="jian-study">
+      <div>
+        <p class="eyebrow">Jian &nbsp; / &nbsp; 間</p>
+        <h1 data-content="research-headline"></h1>
       </div>
-
-      <div class="score-system" aria-label="Convergence system diagram">
-        <div class="score-title">CONVERGENCE SYSTEM</div>
-        <svg class="score-lines" viewBox="0 0 640 500" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M115 140 L240 290 L360 410 L520 290 L600 140"/>
-          <path d="M240 290 L302 112"/>
-          <path d="M520 290 L460 112"/>
-        </svg>
-        <div class="score-node node-memory">body<span class="score-insight">Before thought, there is breath.</span></div>
-        <div class="score-node node-spectral">error<span class="score-insight">The path that would not close.</span></div>
-        <div class="score-node node-trace">desire<span class="score-insight">A movement without an object.</span></div>
-        <div class="score-node root node-sound">form<small>形</small><span class="score-insight">What remains when becoming rests.</span></div>
-        <div class="score-node node-embodied">image-state<span class="score-insight">Not yet image, no longer void.</span></div>
-        <div class="score-node node-gesture">sound<span class="score-insight">A trace of the body, already elsewhere.</span></div>
-        <div class="score-node node-system">system<span class="score-insight">It gathers by letting go.</span></div>
-      </div>
+      <figure class="glyph" aria-label="間 — Jian">
+        <img src="assets/jian/image1.png" alt="間 dissolving into grains of light">
+      </figure>
     </section>
-
-    <section class="research-notes" aria-label="Research notes" data-content="research-notes">
-      <article>
-        <h2>Body As Input</h2>
-        <p>Gesture is treated not as direct expression, but as unstable data entering a technological system.</p>
-      </article>
-      <article>
-        <h2>System As Convergence</h2>
-        <p>The system processes difference, error, and desire, compressing them into relations that can be sensed as form.</p>
-      </article>
-      <article>
-        <h2>Form As Emergence</h2>
-        <p>What appears as form is not a final beauty, but a temporary convergence where instability briefly becomes legible.</p>
-      </article>
-    </section>
+    <div class="reflection">
+      <div data-content="research-paragraphs"></div>
+      <a class="text-link" href="works.html?v=20261213-15">Selected works ↗</a>
+    </div>
   </main>
-  <script src="content-renderer.js"></script>
+  <script src="content-renderer.js?v=20261213-15"></script>
+  <script type="module" src="research.js"></script>
 </body>
 </html>

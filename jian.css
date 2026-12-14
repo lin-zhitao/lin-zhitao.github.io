@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+  --bg: #090a0c;
+  --ink: #edece6;
+  --soft-ink: #b8b9bb;
+  --muted: #96999f;
+  --line: #ffffff24;
+  --accent: #dc7059;
+  --serif: Georgia, "Times New Roman", serif;
+}
+body{margin:0;background:var(--bg);color:var(--ink)}
+.landing .site-header{position:absolute;inset:0 0 auto}
+nav a[aria-current]{opacity:1;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:7px}
+::selection{background:#873d30;color:white}
+canvas{display:block;width:100%;height:100dvh;touch-action:none}
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:clamp(26px,4vw,64px) 5vw;pointer-events:none}
+a{pointer-events:auto;color:inherit;text-decoration:none}
+.signature{font:30px var(--serif);letter-spacing:-.045em}
+.signature span{font:15px 'Songti SC',serif;letter-spacing:.16em;margin-left:12px}
+nav{display:flex;gap:3vw;font:13px Arial,sans-serif;letter-spacing:.04em}
+nav a{opacity:.8;transition:opacity .3s;padding:12px 0}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:7px}
+@media(max-width:680px){
+.site-header{display:block}
+.signature{font-size:26px}
+nav{margin-top:8px;justify-content:space-between;font-size:clamp(11px,3.2vw,14px);letter-spacing:0}
+}
